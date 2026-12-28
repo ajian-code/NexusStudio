@@ -1,0 +1,180 @@
+.nx-analysis {
+  container-type: inline-size;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.an-stack,
+.nx-analysis .an-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  min-width: 0;
+}
+.nx-analysis .an-card {
+  gap: 12px;
+}
+.nx-analysis h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 650;
+}
+.nx-analysis small {
+  color: var(--sub);
+  font-size: 13px;
+}
+.an-row,
+.an-key,
+.an-cost {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.an-row {
+  overflow-wrap: anywhere;
+}
+.an-space {
+  flex: 1;
+}
+.an-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: var(--gap);
+}
+.an-grid:empty {
+  display: none;
+}
+.an-summary {
+  grid-template-columns: minmax(0, 1.9fr) minmax(320px, 1fr);
+}
+.an-compare {
+  grid-template-columns: minmax(260px, 1fr) minmax(0, 2.5fr);
+}
+.an-total,
+.an-amount {
+  font-size: clamp(25px, 3.1cqi, 36px);
+  letter-spacing: -0.03em;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.an-amount {
+  font-size: 24px;
+}
+.an-positive {
+  color: var(--green);
+}
+.an-negative {
+  color: var(--red);
+}
+.an-warn {
+  color: var(--orange);
+}
+.an-facts {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(114px, 1fr));
+  font-size: 13px;
+  color: var(--sub);
+}
+.an-facts b {
+  display: block;
+  font-size: 17px;
+  color: var(--ink);
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.an-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.an-scroll {
+  overflow-x: auto;
+}
+.an-table table {
+  min-width: 780px;
+}
+.an-table :is(th, td):not(:first-child) {
+  text-align: end;
+}
+.an-cost {
+  justify-content: flex-end;
+}
+.an-list {
+  overflow: auto;
+  max-height: 320px;
+}
+.an-summary .an-list {
+  max-height: 210px;
+}
+.an-rank {
+  max-height: 436px;
+}
+.nx-analysis tr[data-active="true"] {
+  background: var(--tint);
+}
+.an-meter,
+.an-meter i {
+  display: block;
+  height: 7px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.an-meter {
+  background: var(--line);
+  margin-top: 6px;
+}
+.an-cost .an-meter {
+  width: 70px;
+  margin: 0;
+}
+.an-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 28%) minmax(36px, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.an-pair > :last-child {
+  text-align: end;
+  font-size: 13px;
+  color: var(--sub);
+}
+.an-pair > :last-child b {
+  display: block;
+  font-size: 14px;
+  color: var(--ink);
+}
+.an-pair .an-meter:first-child {
+  margin-top: 0;
+  background: transparent;
+}
+.an-interval {
+  position: relative;
+}
+.an-interval .an-meter {
+  opacity: 0.42;
+}
+.an-interval > i {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--link);
+  border: 2px solid var(--card);
+}
+@container (width < 840px) {
+  .an-grid {
+    grid-auto-flow: row;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .an-summary .an-list,
+  .an-rank {
+    max-height: 242px;
+  }
+}

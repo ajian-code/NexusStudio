@@ -1,0 +1,1 @@
+import{r as t}from"./react-BSP79zV5.js";class r extends t.Component{getSnapshotBeforeUpdate(e){return Object.is(e.value,this.props.value)||this.props.onBeforeChange(e.value),null}componentDidUpdate(){}render(){return null}}export{r as L};

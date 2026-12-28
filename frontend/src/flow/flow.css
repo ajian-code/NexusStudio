@@ -1,0 +1,91 @@
+.flow-stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--gap, 16px);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.flow-stack h2 {
+  margin: 0;
+  font-size: 1.12rem;
+}
+.flow-stack small,
+.flow-time {
+  color: var(--sub);
+  font-variant-numeric: tabular-nums;
+}
+.flow-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+}
+.flow-fill {
+  flex: 1;
+  min-width: 0;
+}
+.flow-dialog {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--pad, 20px);
+}
+.flow-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 16px;
+}
+.flow-facts:empty {
+  display: none;
+}
+.flow-fact {
+  min-width: 0;
+}
+.flow-fact small {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 5px;
+}
+.flow-fact strong {
+  font-weight: 550;
+}
+.flow-scroll {
+  max-width: 100%;
+  overflow: auto;
+}
+.flow-time {
+  display: grid;
+  grid-template-columns: 7em minmax(0, 1fr) 8em;
+  align-items: center;
+  gap: 10px;
+}
+.flow-time > :last-child {
+  text-align: end;
+}
+.flow-actions,
+.flow-file {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.flow-actions {
+  justify-content: flex-end;
+}
+.flow-mode {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+.flow-note {
+  display: block;
+}
+@media (max-width: 600px) {
+  .flow-actions .flow-mode {
+    flex-basis: 100%;
+  }
+  .flow-time {
+    font-size: 12px;
+    grid-template-columns: 6em minmax(0, 1fr) 6em;
+  }
+}

@@ -1,0 +1,1 @@
+import{X as t}from"./astryx-WorkspaceApp-C58-8FmB.js";import{j as i}from"./react-BSP79zV5.js";import"./astryx-main-sGPBEYZx.js";import"./stylex-Lz0JQ9B8.js";import"./icons-CKgBfoE0.js";import"./index-7OC5HNn7.js";function l({content:o,children:r}){return i.jsx(t,{content:o,placement:"above",focusTrigger:"always",children:r})}export{l as default};

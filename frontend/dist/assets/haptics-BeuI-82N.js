@@ -1,0 +1,1 @@
+import{bc as e}from"./astryx-WorkspaceApp-C58-8FmB.js";import{cQ as t}from"./astryx-main-sGPBEYZx.js";function r(){return typeof navigator<"u"&&typeof navigator.vibrate=="function"}function o(a){return r()?navigator.vibrate([...e[a].value]):!1}t("gestures/haptics/label-id",1);export{r as c,o as p};
